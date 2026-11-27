@@ -689,6 +689,80 @@
   }
 
   /* ===================================================================
+     KIDS CORNER
+     =================================================================== */
+  .kids {
+    background: var(--pure-white);
+  }
+  .kids-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 48px;
+    align-items: center;
+  }
+  @media (max-width: 900px) {
+    .kids-grid { grid-template-columns: 1fr; gap: 34px; }
+  }
+
+  .kids-list { display: grid; gap: 14px; }
+  .kids-item {
+    background: var(--linen-cream); border-radius: var(--radius-md);
+    padding: 20px 22px;
+    display: flex; align-items: center; gap: 16px;
+    border: 1px solid transparent;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  .kids-item:hover { border-color: var(--spinwave-blue-3); transform: translateY(-2px); }
+  .kids-ico {
+    flex-shrink: 0;
+    width: 44px; height: 44px; border-radius: 12px;
+    background: var(--pure-white); color: var(--primary);
+    display: grid; place-items: center;
+  }
+  .kids-item:nth-child(2) .kids-ico { color: var(--accent); }
+  .kids-item:nth-child(4) .kids-ico { color: var(--light-blue); }
+  .kids-item strong {
+    font-family: var(--font-display); font-weight: 600;
+    color: var(--ink); font-size: 1.02rem;
+    display: block; line-height: 1.25; margin-bottom: 3px;
+  }
+  .kids-item span { font-size: 0.88rem; color: var(--cool-grey); line-height: 1.5; }
+
+  /* Splash Merge game promo card */
+  .kids-game {
+    background: linear-gradient(160deg, #2F6FD0 0%, var(--spinwave-blue) 55%, #6FB4F2 100%);
+    border-radius: var(--radius-xl);
+    padding: 38px 32px;
+    text-align: center; color: var(--pure-white);
+    box-shadow: var(--shadow-lg);
+  }
+  .kids-game .eyebrow {
+    background: rgba(255,255,255,0.14); color: var(--pure-white);
+    border-color: rgba(255,255,255,0.32); margin-bottom: 18px;
+  }
+  .kids-game h3 { color: var(--pure-white); font-size: 1.7rem; margin: 0 0 10px; }
+  .kids-game p {
+    color: rgba(255,255,255,0.82); font-size: 0.97rem;
+    max-width: 400px; margin: 0 auto 26px;
+  }
+  .kids-shot {
+    display: block; width: 100%; max-width: 240px; height: auto;
+    margin: 0 auto 26px; border-radius: 18px;
+    border: 3px solid rgba(255,255,255,0.55);
+    box-shadow: 0 20px 44px rgba(0,0,0,0.28);
+  }
+  .kids-game .btn {
+    background: var(--pure-white); color: var(--spinwave-blue);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.20);
+  }
+  .kids-game .btn:hover { box-shadow: 0 16px 34px rgba(0,0,0,0.28); }
+  .kids-game-note {
+    display: block; margin-top: 14px;
+    font-size: 0.82rem; color: rgba(255,255,255,0.72);
+  }
+  @media (max-width: 700px) {
+    .kids-game { padding: 30px 22px; }
+  }
+
+  /* ===================================================================
      LOCATION
      =================================================================== */
   .location {
@@ -1472,6 +1546,7 @@
       <a href="#expect" data-en="What to Expect" data-es="Qué Esperar">What to Expect</a>
       <a href="#drop-off" data-en="Drop Off" data-es="Drop Off">Drop Off</a>
       <a href="#machines" data-en="Machines" data-es="Máquinas">Machines</a>
+      <a href="#kids" data-en="Kids Corner" data-es="Niños">Kids Corner</a>
       <a href="#visit" data-en="Location" data-es="Ubicación">Location</a>
       <a href="#faq" data-en="FAQ" data-es="Preguntas">FAQ</a>
       <a href="/vip" data-en="VIP Club" data-es="Club VIP">VIP Club</a>
@@ -1886,6 +1961,67 @@
   </div>
 </section>
 
+<!-- =================== KIDS CORNER =================== -->
+<section id="kids" class="kids">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-en="Kids Corner" data-es="Rincón Infantil">Kids Corner</span>
+      <h2 data-en="A corner built just for kids." data-es="Un rincón hecho para los niños.">A corner built just for kids.</h2>
+      <p data-en="Laundry day is easier when the kids have a space of their own. Books, games, a quiet desk for homework, and activities to keep them happy while you wash." data-es="El día de lavandería es más fácil cuando los niños tienen su propio espacio. Libros, juegos, un escritorio tranquilo para la tarea y actividades para mantenerlos felices mientras lavas.">Laundry day is easier when the kids have a space of their own. Books, games, a quiet desk for homework, and activities to keep them happy while you wash.</p>
+    </div>
+
+    <div class="kids-grid">
+      <div class="kids-list">
+        <div class="kids-item">
+          <div class="kids-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5 a 9 9 0 0 1 9 1.5 a 9 9 0 0 1 9 -1.5 V 18 a 9 9 0 0 0 -9 1.5 A 9 9 0 0 0 3 18 Z"/><path d="M12 7 v 12.5"/></svg>
+          </div>
+          <div>
+            <strong data-en="Books &amp; Reading" data-es="Libros y Lectura">Books &amp; Reading</strong>
+            <span data-en="A little library to browse while they wait" data-es="Una pequeña biblioteca para explorar mientras esperan">A little library to browse while they wait</span>
+          </div>
+        </div>
+        <div class="kids-item">
+          <div class="kids-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1.6"/><rect x="13" y="13" width="8" height="8" rx="1.6"/><circle cx="7" cy="17" r="4"/><path d="M15 5 h 6"/><path d="M18 2 v 6"/></svg>
+          </div>
+          <div>
+            <strong data-en="Games &amp; Puzzles" data-es="Juegos y Rompecabezas">Games &amp; Puzzles</strong>
+            <span data-en="Board games and puzzles for all ages" data-es="Juegos de mesa y rompecabezas para todas las edades">Board games and puzzles for all ages</span>
+          </div>
+        </div>
+        <div class="kids-item">
+          <div class="kids-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 h 18"/><path d="M5 10 V 7 a 2 2 0 0 1 2 -2 h 10 a 2 2 0 0 1 2 2 v 3"/><path d="M5 10 v 9"/><path d="M19 10 v 9"/><path d="M9 14 h 6"/></svg>
+          </div>
+          <div>
+            <strong data-en="Homework Desk" data-es="Escritorio para Tareas">Homework Desk</strong>
+            <span data-en="A quiet spot to get schoolwork done" data-es="Un lugar tranquilo para hacer la tarea">A quiet spot to get schoolwork done</span>
+          </div>
+        </div>
+        <div class="kids-item">
+          <div class="kids-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 a 9 9 0 1 0 0 18 c 1.4 0 2 -0.9 2 -1.8 c 0 -1.2 -1.1 -1.6 -1.1 -2.7 c 0 -0.8 0.7 -1.5 1.6 -1.5 H 16 a 5 5 0 0 0 5 -5 C 21 6 17 3 12 3 Z"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="11" cy="7.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="9" r="1.2" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <strong data-en="Activities &amp; Crafts" data-es="Actividades y Manualidades">Activities &amp; Crafts</strong>
+            <span data-en="Coloring, crafts, and seasonal activities" data-es="Colorear, manualidades y actividades de temporada">Coloring, crafts, and seasonal activities</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="kids-game">
+        <span class="eyebrow" data-en="Free to Play" data-es="Gratis">Free to Play</span>
+        <img class="kids-shot" src="splash-merge-game.jpg" width="536" height="892" loading="lazy" alt="Splash Merge game screen showing bubbles, sponges and socks merging on the board" />
+        <h3>Splash Merge</h3>
+        <p data-en="Our very own puzzle game, starring Splash. Drop, merge and make a splash — bubbles, sponges and socks. Play free on any phone or tablet, in English or Spanish." data-es="Nuestro propio juego de rompecabezas, con Splash. Suelta, combina y haz splash — burbujas, esponjas y calcetines. Juega gratis en cualquier teléfono o tableta, en inglés o español.">Our very own puzzle game, starring Splash. Drop, merge and make a splash — bubbles, sponges and socks. Play free on any phone or tablet, in English or Spanish.</p>
+        <a class="btn" href="https://playerbit.com/spinwave/splashmerge/" target="_blank" rel="noopener" data-en="Play Splash Merge" data-es="Juega Splash Merge">Play Splash Merge</a>
+        <span class="kids-game-note" data-en="No download needed · Works right in your browser" data-es="Sin descargas · Funciona directo en tu navegador">No download needed · Works right in your browser</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- =================== LOCATION =================== -->
 <section id="visit" class="location">
   <div class="container">
@@ -2121,6 +2257,8 @@
           <li><a href="/calculator" data-en="Which bag do I need?" data-es="¿Qué bolsa necesito?">Which bag do I need?</a></li>
           <li><a href="#machines">Our Machines</a></li>
           <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#kids" data-en="Kids Corner" data-es="Rincón Infantil">Kids Corner</a></li>
+          <li><a href="https://playerbit.com/spinwave/splashmerge/" target="_blank" rel="noopener" data-en="Play Splash Merge" data-es="Juega Splash Merge">Play Splash Merge</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="#notify">Notify Me</a></li>
           <li><a href="/privacy" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a></li>
