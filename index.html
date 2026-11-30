@@ -197,9 +197,14 @@
     display: flex; align-items: center; justify-content: space-between;
     padding: 18px 0;
   }
-  .nav-logo { display: flex; align-items: center; }
+  .nav-logo { display: flex; flex-direction: column; align-items: center; line-height: 1; }
   .nav-logo svg,
   .nav-logo img { height: 51px; width: auto; display: block; }
+  .nav-tagline {
+    margin-top: 4px;
+    font-family: var(--font-display); font-weight: 600; font-size: 0.72rem;
+    letter-spacing: 0.03em; color: var(--spinwave-blue-2); white-space: nowrap;
+  }
   .nav-links { display: flex; align-items: center; gap: 24px; }
   .nav-links a:not(.btn) {
     color: var(--ink); font-weight: 500; font-size: 0.95rem;
@@ -260,6 +265,7 @@
   @media (max-width: 1300px) {
     .nav-logo svg,
     .nav-logo img { height: 42px; }
+    .nav-tagline { font-size: 0.66rem; }
     .nav-toggle { display: inline-flex; }
     .nav-links {
       position: absolute;
@@ -301,6 +307,7 @@
   @media (max-width: 480px) {
     .nav-logo svg,
     .nav-logo img { height: 34px; }
+    .nav-tagline { font-size: 0.6rem; }
   }
 
   /* ===================================================================
@@ -1531,6 +1538,7 @@
   <div class="container nav-inner">
     <a href="#top" class="nav-logo" aria-label="Spinwave Laundry">
       <img src="logo.png" alt="Spinwave Laundry" />
+      <span class="nav-tagline" data-en="Laundry Done Better." data-es="Descubre algo mejor.">Laundry Done Better.</span>
     </a>
     <div class="lang-toggle" role="group" aria-label="Language selector">
       <button type="button" data-lang="en" class="active" aria-label="English">EN</button>
