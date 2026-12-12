@@ -1,13 +1,14 @@
 # Spinwave Laundry
 
-> Spinwave Laundry is a bright, modern, fully attended self-service laundromat opening Saturday, December 12, 2026 at 112 S. Pacific Ave., San Pedro, CA 90731. Built around four promises: clean, fast, friendly, and safe.
+> Spinwave Laundry is a bright, modern, fully attended self-service laundromat now open at 112 S. Pacific Ave., San Pedro, CA 90731. Built around four promises: clean, fast, friendly, and safe.
 
 ## At a glance
 
-- **Status**: Opening Saturday, December 12, 2026
+- **Status**: Open (opened December 12, 2026)
 - **Type**: Self-service laundromat, fully attended
-- **Services**: Self-service washers and dryers, plus Drop Off service (wash, dry, and fold — also known as Fluff & Fold) available from opening day. Tagline: "We do the laundry. You do You." / "Nosotros lavamos. Tú disfruta."
+- **Services**: Self-service washers and dryers, plus Drop Off service (wash, dry, and fold — also known as Fluff & Fold) available daily. Tagline: "We do the laundry. You do You." / "Nosotros lavamos. Tú disfruta."
 - **Address**: 112 S. Pacific Ave., San Pedro, CA 90731
+- **Phone**: (310) 893-1767
 - **Email**: info@gospinwave.com
 - **Instagram**: @spinwavelaundry
 - **Website**: https://spinwavelaundry.com
