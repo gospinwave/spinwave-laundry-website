@@ -717,6 +717,38 @@
   }
 
   /* ===================================================================
+     FASCARD APP CARD
+     =================================================================== */
+  .appcard {
+    display: flex; align-items: center; gap: 26px; flex-wrap: wrap;
+    max-width: 820px; margin: 48px auto 0;
+    padding: 26px 30px;
+    background: var(--pure-white); border-radius: var(--radius-lg);
+    border: 1.5px dashed var(--spinwave-blue-3);
+  }
+  .appcard img {
+    width: 76px; height: 76px; border-radius: 18px; flex-shrink: 0;
+    box-shadow: var(--shadow-sm);
+  }
+  .appcard-text { flex: 1 1 260px; }
+  .appcard-text h3 { font-size: 1.1rem; margin: 0 0 5px; }
+  .appcard-text p { margin: 0; font-size: 0.92rem; line-height: 1.55; color: var(--cool-grey); }
+  .appcard-links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .appcard-links a {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 10px 18px; border-radius: 999px;
+    background: var(--ink); color: var(--pure-white);
+    font-family: var(--font-display); font-weight: 600; font-size: 0.86rem;
+    text-decoration: none; white-space: nowrap;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+  .appcard-links a:hover { transform: translateY(-2px); opacity: 0.9; text-decoration: none; }
+  @media (max-width: 620px) {
+    .appcard { gap: 18px; padding: 22px; }
+    .appcard img { width: 60px; height: 60px; }
+  }
+
+  /* ===================================================================
      THE REMODEL
      =================================================================== */
   .reno { background: linear-gradient(180deg, var(--linen-cream) 0%, var(--pure-white) 100%); }
@@ -1462,7 +1494,7 @@
       "name": "How do I pay at Spinwave Laundry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Spinwave Laundry accepts cash (no coins), credit cards, debit cards, and Apple Pay. Pay however is most convenient."
+        "text": "Spinwave Laundry accepts cash (no coins), credit cards, debit cards, and Apple Pay. Customers can also use the free FasCard app to load a balance and start machines from their phone. Pay however is most convenient."
       }
     },
     {
@@ -1748,6 +1780,74 @@
   </div>
 </section>
 
+<!-- =================== LOCATION =================== -->
+<section id="visit" class="location">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-en="Find Us" data-es="Encuéntranos">Find Us</span>
+      <h2 data-en="Right in the heart of San Pedro." data-es="Justo en el corazón de San Pedro.">Right in the heart of San Pedro.</h2>
+      <p data-en="Convenient parking, brightly lit, and easy to find on S. Pacific Ave." data-es="Estacionamiento conveniente, bien iluminado y fácil de encontrar en S. Pacific Ave.">Convenient parking, brightly lit, and easy to find on S. Pacific Ave.</p>
+    </div>
+
+    <div class="location-grid">
+      <div class="info-card">
+        <div class="info-row">
+          <div class="info-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10 c 0 6 -8 12 -8 12 s -8 -6 -8 -12 a 8 8 0 0 1 16 0 Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Address
+          </div>
+          <strong>112 S. Pacific Ave.<br />San Pedro, CA 90731</strong>
+        </div>
+
+        <div class="info-row">
+          <div class="info-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7 v 5 l 3 2"/></svg>
+            Hours
+          </div>
+          <div class="hours-grid">
+            <span class="d">Monday – Sunday</span><span class="h">6:00 AM – 10:00 PM</span>
+          </div>
+          <p style="margin:8px 0 0;font-size:0.85rem;color:rgba(255,255,255,0.55)" data-en="Open 7 days, 16 hours a day." data-es="Abierto los 7 días, 16 horas al día.">Open 7 days, 16 hours a day.</p>
+        </div>
+
+        <div class="info-row">
+          <div class="info-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92V21a1 1 0 0 1-1.1 1A19 19 0 0 1 2 4.1 1 1 0 0 1 3 3h4.09a1 1 0 0 1 1 .75l1.13 4.51a1 1 0 0 1-.27 1L7.21 11a16 16 0 0 0 5.79 5.79l1.74-1.74a1 1 0 0 1 1-.27l4.51 1.13a1 1 0 0 1 .75 1Z"/></svg>
+            Phone
+          </div>
+          <strong><a href="tel:+13108931767">(310) 893-1767</a></strong>
+        </div>
+
+        <div class="info-row">
+          <div class="info-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7 l 9 6 l 9 -6"/></svg>
+            Email
+          </div>
+          <strong><a href="mailto:info@gospinwave.com">info@gospinwave.com</a></strong>
+        </div>
+
+        <div class="info-row">
+          <div class="info-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            Instagram
+          </div>
+          <strong><a href="https://instagram.com/spinwavelaundry" target="_blank" rel="noopener">@spinwavelaundry</a></strong>
+        </div>
+      </div>
+
+      <div class="map-wrap">
+        <span class="map-pin-badge">Future Home</span>
+        <iframe
+          src="https://maps.google.com/maps?q=112%20S%20Pacific%20Ave%2C%20San%20Pedro%2C%20CA%2090731&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Spinwave Laundry location, 112 S. Pacific Ave., San Pedro, CA">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- =================== GALLERY =================== -->
 <section id="gallery" class="gallery">
   <div class="container">
@@ -1910,120 +2010,6 @@
     </div>
   </div>
 </section>
-<!-- =================== THE REMODEL =================== -->
-<section id="progress" class="reno">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow" data-en="The Remodel" data-es="La Remodelación">The Remodel</span>
-      <h2 data-en="We rebuilt this place, top to bottom." data-es="Reconstruimos este lugar, de principio a fin.">We rebuilt this place, top to bottom.</h2>
-      <p data-en="This corner has been a laundromat for generations. Before we opened the doors, nearly everything behind the walls and under the floor was torn out and replaced." data-es="Esta esquina ha sido una lavandería por generaciones. Antes de abrir las puertas, sacamos y reemplazamos casi todo lo que está detrás de las paredes y debajo del piso.">This corner has been a laundromat for generations. Before we opened the doors, nearly everything behind the walls and under the floor was torn out and replaced.</p>
-    </div>
-
-    <div class="reno-grid">
-      <div class="reno-item">
-        <img src="reno-plumbing.jpg" width="1320" height="1737" loading="lazy" decoding="async" alt="New copper and iron supply lines running above an open trench in the concrete floor during the Spinwave Laundry rebuild" />
-        <div class="reno-body">
-          <h3 data-en="All-new plumbing, top to bottom." data-es="Plomería completamente nueva, de principio a fin.">All-new plumbing, top to bottom.</h3>
-          <p data-en="Every line replaced — not patched — so the water runs fast and everything smells new." data-es="Cada línea reemplazada — no parchada — para que el agua corra rápido y todo huela a nuevo.">Every line replaced — not patched — so the water runs fast and everything smells new.</p>
-        </div>
-      </div>
-      <div class="reno-item">
-        <img src="/email/spinwave-2026-09-lights.jpg" width="1024" height="768" loading="lazy" decoding="async" alt="New LED strip lighting and a freshly painted ceiling above bare machine bases during the Spinwave Laundry rebuild" />
-        <div class="reno-body">
-          <h3 data-en="New floor, ceiling and lighting." data-es="Piso, techo e iluminación nuevos.">New floor, ceiling and lighting.</h3>
-          <p data-en="The single biggest change the moment you walk in." data-es="El cambio más grande en cuanto cruzas la puerta.">The single biggest change the moment you walk in.</p>
-        </div>
-      </div>
-      <div class="reno-item">
-        <img src="inside-restroom.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="The finished restroom at Spinwave Laundry with new tile, grab bars, sink and hand dryer" />
-        <div class="reno-body">
-          <h3 data-en="A brand-new restroom." data-es="Un baño completamente nuevo.">A brand-new restroom.</h3>
-          <p data-en="Fully renovated, clean, and ready for customers." data-es="Totalmente renovado, limpio y listo para nuestros clientes.">Fully renovated, clean, and ready for customers.</p>
-        </div>
-      </div>
-      <div class="reno-item">
-        <img src="reno-ac.jpg" width="1600" height="1746" loading="lazy" decoding="async" alt="A new rooftop air conditioning unit installed above Spinwave Laundry, with more units behind it" />
-        <div class="reno-body">
-          <h3 data-en="New AC units throughout." data-es="Aires acondicionados nuevos.">New AC units throughout.</h3>
-          <p data-en="Comfortable year-round, however busy the store gets." data-es="Cómodo todo el año, por muy llena que esté la tienda.">Comfortable year-round, however busy the store gets.</p>
-        </div>
-      </div>
-      <div class="reno-item">
-        <img src="reno-dryer-vents.jpg" width="1600" height="1722" loading="lazy" decoding="async" alt="A row of new galvanized dryer vents with elbow caps installed on the roof of Spinwave Laundry" />
-        <div class="reno-body">
-          <h3 data-en="New dryer vents." data-es="Ductos de secadora nuevos.">New dryer vents.</h3>
-          <p data-en="Rebuilt venting on every dryer, for proper airflow and loads that come out dry." data-es="Ventilación nueva en cada secadora, para un flujo de aire correcto y ropa que sale seca.">Rebuilt venting on every dryer, for proper airflow and loads that come out dry.</p>
-        </div>
-      </div>
-      <div class="reno-item">
-        <img src="/email/spinwave-2026-11-waterheaters.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Four wall-mounted commercial tankless water heaters installed at Spinwave Laundry" />
-        <div class="reno-body">
-          <h3 data-en="New tankless water heaters." data-es="Calentadores de agua sin tanque, nuevos.">New tankless water heaters.</h3>
-          <p data-en="Four commercial units instead of one tank — hot water that never runs out." data-es="Cuatro unidades comerciales en vez de un solo tanque — agua caliente que nunca se acaba.">Four commercial units instead of one tank — hot water that never runs out.</p>
-        </div>
-      </div>
-      <div class="reno-item">
-        <img src="reno-security.jpg" width="1600" height="2133" loading="lazy" decoding="async" alt="Security cameras mounted on the corner of the Spinwave Laundry building above Video Monitoring 24 hours signs" />
-        <div class="reno-body">
-          <h3 data-en="New security systems, inside and out." data-es="Sistemas de seguridad nuevos, por dentro y por fuera.">New security systems, inside and out.</h3>
-          <p data-en="Cameras, alarms and monitoring covering the whole store and the lot." data-es="Cámaras, alarmas y monitoreo que cubren toda la tienda y el estacionamiento.">Cameras, alarms and monitoring covering the whole store and the lot.</p>
-        </div>
-      </div>
-      <div class="reno-item">
-        <img src="reno-sound.jpg" width="1600" height="1604" loading="lazy" decoding="async" alt="A black pendant speaker hanging from the exposed wooden ceiling joists at Spinwave Laundry" />
-        <div class="reno-body">
-          <h3 data-en="A new sound system." data-es="Un sistema de sonido nuevo.">A new sound system.</h3>
-          <p data-en="Cool jams all day, in every corner of the store." data-es="Buena música todo el día, en cada rincón de la tienda.">Cool jams all day, in every corner of the store.</p>
-        </div>
-      </div>
-      <div class="reno-item">
-        <img src="reno-parking.jpg" width="1320" height="1554" loading="lazy" decoding="async" alt="A worker in a high-visibility jacket spreading fresh sealcoat across the parking lot behind Spinwave Laundry" />
-        <div class="reno-body">
-          <h3 data-en="A resurfaced parking lot." data-es="Estacionamiento repavimentado.">A resurfaced parking lot.</h3>
-          <p data-en="Repaved, resealed and restriped — easy in, easy out." data-es="Repavimentado, sellado y pintado — fácil entrar y salir.">Repaved, resealed and restriped — easy in, easy out.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- =================== DROP OFF =================== -->
-<section id="drop-off" class="fluff">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow accent" data-en="Drop Off — Available Now" data-es="Drop Off — Disponible Ahora">Drop Off — Available Now</span>
-      <h2 data-en="We do the laundry. You do You." data-es="Nosotros lavamos. Tú disfruta.">We do the laundry. You do You.</h2>
-      <p data-en="Our Drop Off service is ready now: bring us your laundry and our team will wash, dry, and neatly fold it for you." data-es="Nuestro servicio de Drop Off ya está disponible: tráenos tu ropa y nuestro equipo la lavará, secará y doblará cuidadosamente por ti.">Our Drop Off service is ready now: bring us your laundry and our team will wash, dry, and neatly fold it for you.</p>
-    </div>
-    <div class="fluff-steps">
-      <div class="step">
-        <div class="feature-num">01</div>
-        <div class="feature-icon">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 h14 l-1.4 11 a2 2 0 0 1 -2 1.8 H8.4 a2 2 0 0 1 -2 -1.8 Z"/><path d="M8.5 9 V7 a3.5 3.5 0 0 1 7 0 v2"/></svg>
-        </div>
-        <h3 data-en="Drop it off" data-es="Entrega tu ropa">Drop it off</h3>
-        <p data-en="Bring in your laundry — we take it from there." data-es="Trae tu ropa — nosotros nos encargamos desde ahí.">Bring in your laundry — we take it from there.</p>
-      </div>
-      <div class="step">
-        <div class="feature-num">02</div>
-        <div class="feature-icon">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5 12 q 2 -2 4 0 t 4 0 t 4 0 t 2 0" stroke-width="1.8"/></svg>
-        </div>
-        <h3 data-en="We wash, dry &amp; fold" data-es="Lavamos, secamos y doblamos">We wash, dry &amp; fold</h3>
-        <p data-en="Handled with care by our team, on our high-efficiency machines." data-es="Con el cuidado de nuestro equipo y nuestras máquinas de alta eficiencia.">Handled with care by our team, on our high-efficiency machines.</p>
-      </div>
-      <div class="step">
-        <div class="feature-num">03</div>
-        <div class="feature-icon">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8 h16 v4 a8 8 0 0 1 -16 0 Z"/><path d="M4 12 h16" stroke-width="1.6"/><path d="M9 4 l3 3 l3 -3" /></svg>
-        </div>
-        <h3 data-en="Pick up fresh" data-es="Recoge tu ropa fresca">Pick up fresh</h3>
-        <p data-en="Neatly folded, fresh, and ready to go." data-es="Perfectamente doblada, fresca y lista para llevar.">Neatly folded, fresh, and ready to go.</p>
-      </div>
-    </div>
-    <p class="fluff-cta"><a href="#notify" class="btn btn-primary btn-arrow" data-en="Get Opening Updates" data-es="Recibir Avisos de Apertura">Get Opening Updates</a><a href="/calculator" class="btn btn-ghost" data-en="Which bag do I need?" data-es="¿Qué bolsa necesito?">Which bag do I need?</a></p>
-  </div>
-</section>
 
 <!-- =================== WHAT TO EXPECT =================== -->
 <section id="expect" class="expect">
@@ -2116,6 +2102,18 @@
         <div class="label">Large High-Speed</div>
       </div>
     </div>
+
+    <div class="appcard">
+      <img src="fascard-app-icon.png" width="256" height="256" loading="lazy" decoding="async" alt="The FasCard app icon" />
+      <div class="appcard-text">
+        <h3 data-en="Start a machine from your phone." data-es="Enciende una máquina desde tu teléfono.">Start a machine from your phone.</h3>
+        <p data-en="Our machines work with the free FasCard app: check your balance, see which machines are free, start a wash by scanning the reader, and get a notification when your cycle is done. You can also just tap your card, cash, credit, debit or Apple Pay in store." data-es="Nuestras máquinas funcionan con la app gratuita FasCard: consulta tu saldo, mira qué máquinas están libres, inicia un lavado escaneando el lector y recibe una notificación cuando termine tu ciclo. También puedes pagar en la tienda con tu tarjeta, efectivo, crédito, débito o Apple Pay.">Our machines work with the free FasCard app: check your balance, see which machines are free, start a wash by scanning the reader, and get a notification when your cycle is done. You can also just tap your card, cash, credit, debit or Apple Pay in store.</p>
+      </div>
+      <div class="appcard-links">
+        <a href="https://apps.apple.com/us/app/fascard/id971906763" target="_blank" rel="noopener">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.fascard.mobile" target="_blank" rel="noopener">Google Play</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -2201,70 +2199,116 @@
   </div>
 </section>
 
-
-<!-- =================== LOCATION =================== -->
-<section id="visit" class="location">
+<!-- =================== DROP OFF =================== -->
+<section id="drop-off" class="fluff">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow" data-en="Find Us" data-es="Encuéntranos">Find Us</span>
-      <h2 data-en="Right in the heart of San Pedro." data-es="Justo en el corazón de San Pedro.">Right in the heart of San Pedro.</h2>
-      <p data-en="Convenient parking, brightly lit, and easy to find on S. Pacific Ave." data-es="Estacionamiento conveniente, bien iluminado y fácil de encontrar en S. Pacific Ave.">Convenient parking, brightly lit, and easy to find on S. Pacific Ave.</p>
+      <span class="eyebrow accent" data-en="Drop Off — Available Now" data-es="Drop Off — Disponible Ahora">Drop Off — Available Now</span>
+      <h2 data-en="We do the laundry. You do You." data-es="Nosotros lavamos. Tú disfruta.">We do the laundry. You do You.</h2>
+      <p data-en="Our Drop Off service is ready now: bring us your laundry and our team will wash, dry, and neatly fold it for you." data-es="Nuestro servicio de Drop Off ya está disponible: tráenos tu ropa y nuestro equipo la lavará, secará y doblará cuidadosamente por ti.">Our Drop Off service is ready now: bring us your laundry and our team will wash, dry, and neatly fold it for you.</p>
+    </div>
+    <div class="fluff-steps">
+      <div class="step">
+        <div class="feature-num">01</div>
+        <div class="feature-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 h14 l-1.4 11 a2 2 0 0 1 -2 1.8 H8.4 a2 2 0 0 1 -2 -1.8 Z"/><path d="M8.5 9 V7 a3.5 3.5 0 0 1 7 0 v2"/></svg>
+        </div>
+        <h3 data-en="Drop it off" data-es="Entrega tu ropa">Drop it off</h3>
+        <p data-en="Bring in your laundry — we take it from there." data-es="Trae tu ropa — nosotros nos encargamos desde ahí.">Bring in your laundry — we take it from there.</p>
+      </div>
+      <div class="step">
+        <div class="feature-num">02</div>
+        <div class="feature-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5 12 q 2 -2 4 0 t 4 0 t 4 0 t 2 0" stroke-width="1.8"/></svg>
+        </div>
+        <h3 data-en="We wash, dry &amp; fold" data-es="Lavamos, secamos y doblamos">We wash, dry &amp; fold</h3>
+        <p data-en="Handled with care by our team, on our high-efficiency machines." data-es="Con el cuidado de nuestro equipo y nuestras máquinas de alta eficiencia.">Handled with care by our team, on our high-efficiency machines.</p>
+      </div>
+      <div class="step">
+        <div class="feature-num">03</div>
+        <div class="feature-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8 h16 v4 a8 8 0 0 1 -16 0 Z"/><path d="M4 12 h16" stroke-width="1.6"/><path d="M9 4 l3 3 l3 -3" /></svg>
+        </div>
+        <h3 data-en="Pick up fresh" data-es="Recoge tu ropa fresca">Pick up fresh</h3>
+        <p data-en="Neatly folded, fresh, and ready to go." data-es="Perfectamente doblada, fresca y lista para llevar.">Neatly folded, fresh, and ready to go.</p>
+      </div>
+    </div>
+    <p class="fluff-cta"><a href="#notify" class="btn btn-primary btn-arrow" data-en="Get Opening Updates" data-es="Recibir Avisos de Apertura">Get Opening Updates</a><a href="/calculator" class="btn btn-ghost" data-en="Which bag do I need?" data-es="¿Qué bolsa necesito?">Which bag do I need?</a></p>
+  </div>
+</section>
+
+<!-- =================== THE REMODEL =================== -->
+<section id="progress" class="reno">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-en="The Remodel" data-es="La Remodelación">The Remodel</span>
+      <h2 data-en="We rebuilt this place, top to bottom." data-es="Reconstruimos este lugar, de principio a fin.">We rebuilt this place, top to bottom.</h2>
+      <p data-en="This corner has been a laundromat for generations. Before we opened the doors, nearly everything behind the walls and under the floor was torn out and replaced." data-es="Esta esquina ha sido una lavandería por generaciones. Antes de abrir las puertas, sacamos y reemplazamos casi todo lo que está detrás de las paredes y debajo del piso.">This corner has been a laundromat for generations. Before we opened the doors, nearly everything behind the walls and under the floor was torn out and replaced.</p>
     </div>
 
-    <div class="location-grid">
-      <div class="info-card">
-        <div class="info-row">
-          <div class="info-label">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10 c 0 6 -8 12 -8 12 s -8 -6 -8 -12 a 8 8 0 0 1 16 0 Z"/><circle cx="12" cy="10" r="3"/></svg>
-            Address
-          </div>
-          <strong>112 S. Pacific Ave.<br />San Pedro, CA 90731</strong>
-        </div>
-
-        <div class="info-row">
-          <div class="info-label">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7 v 5 l 3 2"/></svg>
-            Hours
-          </div>
-          <div class="hours-grid">
-            <span class="d">Monday – Sunday</span><span class="h">6:00 AM – 10:00 PM</span>
-          </div>
-          <p style="margin:8px 0 0;font-size:0.85rem;color:rgba(255,255,255,0.55)" data-en="Open 7 days, 16 hours a day." data-es="Abierto los 7 días, 16 horas al día.">Open 7 days, 16 hours a day.</p>
-        </div>
-
-        <div class="info-row">
-          <div class="info-label">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92V21a1 1 0 0 1-1.1 1A19 19 0 0 1 2 4.1 1 1 0 0 1 3 3h4.09a1 1 0 0 1 1 .75l1.13 4.51a1 1 0 0 1-.27 1L7.21 11a16 16 0 0 0 5.79 5.79l1.74-1.74a1 1 0 0 1 1-.27l4.51 1.13a1 1 0 0 1 .75 1Z"/></svg>
-            Phone
-          </div>
-          <strong><a href="tel:+13108931767">(310) 893-1767</a></strong>
-        </div>
-
-        <div class="info-row">
-          <div class="info-label">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7 l 9 6 l 9 -6"/></svg>
-            Email
-          </div>
-          <strong><a href="mailto:info@gospinwave.com">info@gospinwave.com</a></strong>
-        </div>
-
-        <div class="info-row">
-          <div class="info-label">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-            Instagram
-          </div>
-          <strong><a href="https://instagram.com/spinwavelaundry" target="_blank" rel="noopener">@spinwavelaundry</a></strong>
+    <div class="reno-grid">
+      <div class="reno-item">
+        <img src="reno-plumbing.jpg" width="1320" height="1737" loading="lazy" decoding="async" alt="New copper and iron supply lines running above an open trench in the concrete floor during the Spinwave Laundry rebuild" />
+        <div class="reno-body">
+          <h3 data-en="All-new plumbing, top to bottom." data-es="Plomería completamente nueva, de principio a fin.">All-new plumbing, top to bottom.</h3>
+          <p data-en="Every line replaced — not patched — so the water runs fast and everything smells new." data-es="Cada línea reemplazada — no parchada — para que el agua corra rápido y todo huela a nuevo.">Every line replaced — not patched — so the water runs fast and everything smells new.</p>
         </div>
       </div>
-
-      <div class="map-wrap">
-        <span class="map-pin-badge">Future Home</span>
-        <iframe
-          src="https://maps.google.com/maps?q=112%20S%20Pacific%20Ave%2C%20San%20Pedro%2C%20CA%2090731&t=&z=16&ie=UTF8&iwloc=&output=embed"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          title="Spinwave Laundry location, 112 S. Pacific Ave., San Pedro, CA">
-        </iframe>
+      <div class="reno-item">
+        <img src="/email/spinwave-2026-09-lights.jpg" width="1024" height="768" loading="lazy" decoding="async" alt="New LED strip lighting and a freshly painted ceiling above bare machine bases during the Spinwave Laundry rebuild" />
+        <div class="reno-body">
+          <h3 data-en="New floor, ceiling and lighting." data-es="Piso, techo e iluminación nuevos.">New floor, ceiling and lighting.</h3>
+          <p data-en="The single biggest change the moment you walk in." data-es="El cambio más grande en cuanto cruzas la puerta.">The single biggest change the moment you walk in.</p>
+        </div>
+      </div>
+      <div class="reno-item">
+        <img src="inside-restroom.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="The finished restroom at Spinwave Laundry with new tile, grab bars, sink and hand dryer" />
+        <div class="reno-body">
+          <h3 data-en="A brand-new restroom." data-es="Un baño completamente nuevo.">A brand-new restroom.</h3>
+          <p data-en="Fully renovated, clean, and ready for customers." data-es="Totalmente renovado, limpio y listo para nuestros clientes.">Fully renovated, clean, and ready for customers.</p>
+        </div>
+      </div>
+      <div class="reno-item">
+        <img src="reno-ac.jpg" width="1600" height="1746" loading="lazy" decoding="async" alt="A new rooftop air conditioning unit installed above Spinwave Laundry, with more units behind it" />
+        <div class="reno-body">
+          <h3 data-en="New AC units throughout." data-es="Aires acondicionados nuevos.">New AC units throughout.</h3>
+          <p data-en="Comfortable year-round, however busy the store gets." data-es="Cómodo todo el año, por muy llena que esté la tienda.">Comfortable year-round, however busy the store gets.</p>
+        </div>
+      </div>
+      <div class="reno-item">
+        <img src="reno-dryer-vents.jpg" width="1600" height="1722" loading="lazy" decoding="async" alt="A row of new galvanized dryer vents with elbow caps installed on the roof of Spinwave Laundry" />
+        <div class="reno-body">
+          <h3 data-en="New dryer vents." data-es="Ductos de secadora nuevos.">New dryer vents.</h3>
+          <p data-en="Rebuilt venting on every dryer, for proper airflow and loads that come out dry." data-es="Ventilación nueva en cada secadora, para un flujo de aire correcto y ropa que sale seca.">Rebuilt venting on every dryer, for proper airflow and loads that come out dry.</p>
+        </div>
+      </div>
+      <div class="reno-item">
+        <img src="/email/spinwave-2026-11-waterheaters.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Four wall-mounted commercial tankless water heaters installed at Spinwave Laundry" />
+        <div class="reno-body">
+          <h3 data-en="New tankless water heaters." data-es="Calentadores de agua sin tanque, nuevos.">New tankless water heaters.</h3>
+          <p data-en="Four commercial units instead of one tank — hot water that never runs out." data-es="Cuatro unidades comerciales en vez de un solo tanque — agua caliente que nunca se acaba.">Four commercial units instead of one tank — hot water that never runs out.</p>
+        </div>
+      </div>
+      <div class="reno-item">
+        <img src="reno-security.jpg" width="1600" height="2133" loading="lazy" decoding="async" alt="Security cameras mounted on the corner of the Spinwave Laundry building above Video Monitoring 24 hours signs" />
+        <div class="reno-body">
+          <h3 data-en="New security systems, inside and out." data-es="Sistemas de seguridad nuevos, por dentro y por fuera.">New security systems, inside and out.</h3>
+          <p data-en="Cameras, alarms and monitoring covering the whole store and the lot." data-es="Cámaras, alarmas y monitoreo que cubren toda la tienda y el estacionamiento.">Cameras, alarms and monitoring covering the whole store and the lot.</p>
+        </div>
+      </div>
+      <div class="reno-item">
+        <img src="reno-sound.jpg" width="1600" height="1604" loading="lazy" decoding="async" alt="A black pendant speaker hanging from the exposed wooden ceiling joists at Spinwave Laundry" />
+        <div class="reno-body">
+          <h3 data-en="A new sound system." data-es="Un sistema de sonido nuevo.">A new sound system.</h3>
+          <p data-en="Cool jams all day, in every corner of the store." data-es="Buena música todo el día, en cada rincón de la tienda.">Cool jams all day, in every corner of the store.</p>
+        </div>
+      </div>
+      <div class="reno-item">
+        <img src="reno-parking.jpg" width="1320" height="1554" loading="lazy" decoding="async" alt="A worker in a high-visibility jacket spreading fresh sealcoat across the parking lot behind Spinwave Laundry" />
+        <div class="reno-body">
+          <h3 data-en="A resurfaced parking lot." data-es="Estacionamiento repavimentado.">A resurfaced parking lot.</h3>
+          <p data-en="Repaved, resealed and restriped — easy in, easy out." data-es="Repavimentado, sellado y pintado — fácil entrar y salir.">Repaved, resealed and restriped — easy in, easy out.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -2301,7 +2345,7 @@
       </details>
       <details class="faq-item">
         <summary data-en="How do I pay at Spinwave Laundry?" data-es="¿Cómo pago en Spinwave Laundry?">How do I pay at Spinwave Laundry?</summary>
-        <p data-en="We accept &lt;strong&gt;cash (no coins), credit cards, debit cards, and Apple Pay&lt;/strong&gt;. Pay however is most convenient." data-es="Aceptamos &lt;strong&gt;efectivo (sin monedas), tarjetas de crédito, tarjetas de débito y Apple Pay&lt;/strong&gt;. Paga como te resulte más conveniente.">We accept <strong>cash (no coins), credit cards, debit cards, and Apple Pay</strong>. Pay however is most convenient.</p>
+        <p data-en="We accept &lt;strong&gt;cash (no coins), credit cards, debit cards, and Apple Pay&lt;/strong&gt;. You can also use the free &lt;strong&gt;FasCard&lt;/strong&gt; app to load a balance and start machines from your phone. Pay however is most convenient." data-es="Aceptamos &lt;strong&gt;efectivo (sin monedas), tarjetas de crédito, tarjetas de débito y Apple Pay&lt;/strong&gt;. También puedes usar la app gratuita &lt;strong&gt;FasCard&lt;/strong&gt; para cargar saldo y encender las máquinas desde tu teléfono. Paga como te sea más conveniente.">We accept <strong>cash (no coins), credit cards, debit cards, and Apple Pay</strong>. You can also use the free <strong>FasCard</strong> app to load a balance and start machines from your phone. Pay however is most convenient.</p>
       </details>
       <details class="faq-item">
         <summary data-en="Is Spinwave Laundry attended or self-service?" data-es="¿Es Spinwave Laundry atendida o de autoservicio?">Is Spinwave Laundry attended or self-service?</summary>
