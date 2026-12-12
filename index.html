@@ -839,36 +839,37 @@
   .kids-game {
     background: linear-gradient(160deg, #2F6FD0 0%, var(--spinwave-blue) 55%, #6FB4F2 100%);
     border-radius: var(--radius-xl);
-    padding: 38px 32px;
+    padding: 22px 20px;
     text-align: center; color: var(--pure-white);
     box-shadow: var(--shadow-lg);
   }
   .kids-game .eyebrow {
     background: rgba(255,255,255,0.14); color: var(--pure-white);
-    border-color: rgba(255,255,255,0.32); margin-bottom: 18px;
+    border-color: rgba(255,255,255,0.32); margin-bottom: 11px; font-size: 0.72rem; padding: 5px 12px;
   }
-  .kids-game h3 { color: var(--pure-white); font-size: 1.7rem; margin: 0 0 10px; }
+  .kids-game h3 { color: var(--pure-white); font-size: 1.15rem; margin: 0 0 6px; }
   .kids-game p {
-    color: rgba(255,255,255,0.82); font-size: 0.97rem;
-    max-width: 400px; margin: 0 auto 26px;
+    color: rgba(255,255,255,0.82); font-size: 0.85rem; line-height: 1.5;
+    max-width: 330px; margin: 0 auto 15px;
   }
   .kids-shot {
-    display: block; width: 100%; max-width: 240px; height: auto;
-    margin: 0 auto 26px; border-radius: 18px;
-    border: 3px solid rgba(255,255,255,0.55);
-    box-shadow: 0 20px 44px rgba(0,0,0,0.28);
+    display: block; width: 100%; max-width: 128px; height: auto;
+    margin: 0 auto 15px; border-radius: 11px;
+    border: 2px solid rgba(255,255,255,0.55);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.26);
   }
   .kids-game .btn {
     background: var(--pure-white); color: var(--spinwave-blue);
-    box-shadow: 0 12px 28px rgba(0,0,0,0.20);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.20);
+    padding: 11px 20px; font-size: 0.88rem;
   }
   .kids-game .btn:hover { box-shadow: 0 16px 34px rgba(0,0,0,0.28); }
   .kids-game-note {
-    display: block; margin-top: 14px;
-    font-size: 0.82rem; color: rgba(255,255,255,0.72);
+    display: block; margin-top: 9px;
+    font-size: 0.74rem; color: rgba(255,255,255,0.72);
   }
   @media (max-width: 700px) {
-    .kids-game { padding: 30px 22px; }
+    .kids-game { padding: 20px 16px; }
   }
 
   /* ===================================================================
@@ -1243,10 +1244,7 @@
   }
 
   /* Historical photo gallery */
-  .about-history {
-    border-top: 1px solid rgba(78, 159, 235, 0.10);
-    padding-top: 48px;
-  }
+  .about-history { border-top: 0; padding-top: 0; }
   .about-history-head {
     text-align: center;
     max-width: 600px;
@@ -1760,23 +1758,6 @@
       </div>
     </details>
 
-    <div class="about-history">
-      <div class="about-history-head">
-        <span class="eyebrow">Pacific Avenue, San Pedro</span>
-        <h3 data-en="104 years of community history." data-es="104 años de historia comunitaria.">104 years of community history.</h3>
-        <p data-en="The building has been a part of this neighborhood for over a century. We're honored to add the next chapter." data-es="El edificio ha sido parte de este vecindario por más de un siglo. Es un honor para nosotros añadir el siguiente capítulo.">The building has been a part of this neighborhood for over a century. We're honored to add the next chapter.</p>
-      </div>
-      <div class="about-history-gallery">
-        <figure>
-          <img src="pacific-ave-historical-1.jpg" alt="Historical photo of Pacific Avenue in San Pedro, California" loading="lazy" />
-          <figcaption>Pacific Avenue, San Pedro — in earlier years</figcaption>
-        </figure>
-        <figure>
-          <img src="pacific-ave-historical-2.jpg" alt="Historical photo of Pacific Avenue in San Pedro, California" loading="lazy" />
-          <figcaption>The street as it once stood</figcaption>
-        </figure>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -2233,7 +2214,30 @@
         <p data-en="Neatly folded, fresh, and ready to go." data-es="Perfectamente doblada, fresca y lista para llevar.">Neatly folded, fresh, and ready to go.</p>
       </div>
     </div>
-    <p class="fluff-cta"><a href="#notify" class="btn btn-primary btn-arrow" data-en="Get Opening Updates" data-es="Recibir Avisos de Apertura">Get Opening Updates</a><a href="/calculator" class="btn btn-ghost" data-en="Which bag do I need?" data-es="¿Qué bolsa necesito?">Which bag do I need?</a></p>
+    <p class="fluff-cta"><a href="#notify" class="btn btn-primary btn-arrow" data-en="Stay in the Loop" data-es="Mantente Informado">Stay in the Loop</a><a href="/calculator" class="btn btn-ghost" data-en="Which bag do I need?" data-es="¿Qué bolsa necesito?">Which bag do I need?</a></p>
+  </div>
+</section>
+
+<!-- =================== PACIFIC AVENUE =================== -->
+<section id="history" class="about">
+  <div class="container">
+    <div class="about-history">
+      <div class="about-history-head">
+        <span class="eyebrow">Pacific Avenue, San Pedro</span>
+        <h3 data-en="104 years of community history." data-es="104 años de historia comunitaria.">104 years of community history.</h3>
+        <p data-en="The building has been a part of this neighborhood for over a century. We're honored to add the next chapter." data-es="El edificio ha sido parte de este vecindario por más de un siglo. Es un honor para nosotros añadir el siguiente capítulo.">The building has been a part of this neighborhood for over a century. We're honored to add the next chapter.</p>
+      </div>
+      <div class="about-history-gallery">
+        <figure>
+          <img src="pacific-ave-historical-1.jpg" alt="Historical photo of Pacific Avenue in San Pedro, California" loading="lazy" />
+          <figcaption>Pacific Avenue, San Pedro — in earlier years</figcaption>
+        </figure>
+        <figure>
+          <img src="pacific-ave-historical-2.jpg" alt="Historical photo of Pacific Avenue in San Pedro, California" loading="lazy" />
+          <figcaption>The street as it once stood</figcaption>
+        </figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -2262,10 +2266,10 @@
         </div>
       </div>
       <div class="reno-item">
-        <img src="inside-restroom.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="The finished restroom at Spinwave Laundry with new tile, grab bars, sink and hand dryer" />
+        <img src="reno-parking.jpg" width="1320" height="1554" loading="lazy" decoding="async" alt="A worker in a high-visibility jacket spreading fresh sealcoat across the parking lot behind Spinwave Laundry" />
         <div class="reno-body">
-          <h3 data-en="A brand-new restroom." data-es="Un baño completamente nuevo.">A brand-new restroom.</h3>
-          <p data-en="Fully renovated, clean, and ready for customers." data-es="Totalmente renovado, limpio y listo para nuestros clientes.">Fully renovated, clean, and ready for customers.</p>
+          <h3 data-en="A resurfaced parking lot." data-es="Estacionamiento repavimentado.">A resurfaced parking lot.</h3>
+          <p data-en="Repaved, resealed and restriped — easy in, easy out." data-es="Repavimentado, sellado y pintado — fácil entrar y salir.">Repaved, resealed and restriped — easy in, easy out.</p>
         </div>
       </div>
       <div class="reno-item">
@@ -2301,13 +2305,6 @@
         <div class="reno-body">
           <h3 data-en="A new sound system." data-es="Un sistema de sonido nuevo.">A new sound system.</h3>
           <p data-en="Cool jams all day, in every corner of the store." data-es="Buena música todo el día, en cada rincón de la tienda.">Cool jams all day, in every corner of the store.</p>
-        </div>
-      </div>
-      <div class="reno-item">
-        <img src="reno-parking.jpg" width="1320" height="1554" loading="lazy" decoding="async" alt="A worker in a high-visibility jacket spreading fresh sealcoat across the parking lot behind Spinwave Laundry" />
-        <div class="reno-body">
-          <h3 data-en="A resurfaced parking lot." data-es="Estacionamiento repavimentado.">A resurfaced parking lot.</h3>
-          <p data-en="Repaved, resealed and restriped — easy in, easy out." data-es="Repavimentado, sellado y pintado — fácil entrar y salir.">Repaved, resealed and restriped — easy in, easy out.</p>
         </div>
       </div>
     </div>
